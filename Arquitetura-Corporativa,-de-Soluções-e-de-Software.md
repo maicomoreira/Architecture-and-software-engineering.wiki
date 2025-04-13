@@ -1,10 +1,19 @@
 # Arquitetura Corporativa, de Soluções e de Software
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dc174914-7870-4e90-83cc-ca3d9fdbaed4" alt="Arquitetura em TI" width="600"/>
+</p>
+
 > _Entendendo as Diferenças, Papéis e o Valor Estratégico para as Organizações_
 
 # Introdução
 
-Imagine uma orquestra. O maestro precisa garantir que cada instrumento entre no tempo certo, que todos toquem na mesma harmonia e que a música final represente a visão do compositor. Esse é o papel da arquitetura em tecnologia da informação: alinhar estratégia, soluções e sistemas para entregar valor ao negócio.
+Imagine uma orquestra. O maestro precisa garantir que cada instrumento entre no tempo certo, que todos toquem na mesma harmonia e que a música final represente a visão do compositor.
+
+![image](https://github.com/user-attachments/assets/97121a8a-25fd-43b2-a91f-8321db92b1df)
+ 
+
+Esse é o papel da arquitetura em tecnologia da informação: alinhar estratégia, soluções e sistemas para entregar valor ao negócio.
 
 > Neste artigo, você entenderá:
 - As diferenças entre Arquitetura Corporativa, de Soluções e de Software;
@@ -63,6 +72,7 @@ Ao conversar com Carlos, Arquiteto de Soluções, e Joana, Arquiteta de Software
 
 
 ## Comparativo Profissional
+
 Arquitetura | Perfil Profissional | Skills Técnicas | Soft Skills
 -- | -- | -- | --
 Corporativa | Estratégico, visão holística | TOGAF, LeanIX, Capabilities, ArchiMate | Comunicação executiva, visão sistêmica
@@ -101,6 +111,11 @@ _Camadas da Arquitetura Empresarial:_
 
 # Conclusão
 A arquitetura de TI vai muito além de escolher frameworks ou linguagens. Ela é a espinha dorsal que conecta o presente ao futuro da organização. Quando bem estruturada, ela evita desperdícios, acelera entregas e dá segurança às decisões.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/07f6ede2-0b34-4cc3-8dd7-bbe6333421c3" alt="Arquitetura em TI" width="600"/>
+</p>
+
 
 Agora é com você!
 
