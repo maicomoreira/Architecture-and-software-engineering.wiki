@@ -7,11 +7,11 @@
 Imagine uma orquestra. O maestro precisa garantir que cada instrumento entre no tempo certo, que todos toquem na mesma harmonia e que a música final represente a visão do compositor. Esse é o papel da arquitetura em tecnologia da informação: alinhar estratégia, soluções e sistemas para entregar valor ao negócio.
 
 > Neste artigo, você entenderá:
-> * As diferenças entre Arquitetura Corporativa, de Soluções e de Software;
-> * Como esses níveis se relacionam e se complementam;
-> * Os prejuízos que as empresas enfrentam quando negligenciam essas camadas;
-> * Os perfis profissionais requeridos em cada camada;
-> * Ferramentas recomendadas para cada função.
+- As diferenças entre Arquitetura Corporativa, de Soluções e de Software;
+- Como esses níveis se relacionam e se complementam;
+- Os prejuízos que as empresas enfrentam quando negligenciam essas camadas;
+- Os perfis profissionais requeridos em cada camada;
+- Ferramentas recomendadas para cada função.
 
 
 # Contexto
@@ -48,7 +48,6 @@ Ao conversar com Carlos, Arquiteto de Soluções, e Joana, Arquiteta de Software
 
 **Ferramentas:** Lucidchart, C4 Model, ArchiMate, Enterprise Architect, Draw.io
 
-⸻
 
 ## Arquitetura de Software (Software Architecture)
 **Foco:** Estrutura interna de sistemas e aplicações.
@@ -60,4 +59,53 @@ Ao conversar com Carlos, Arquiteto de Soluções, e Joana, Arquiteta de Software
 * Avalia desempenho, escalabilidade, manutenibilidade;
 * Atua próximo a times de desenvolvimento.
 
-**Ferramentas: **PlantUML, C4 Model, SonarQube, Structurizr, Visual Paradigm, UML
+**Ferramentas:** PlantUML, C4 Model, SonarQube, Structurizr, Visual Paradigm, UML
+
+
+## Comparativo Profissional
+Arquitetura | Perfil Profissional | Skills Técnicas | Soft Skills
+-- | -- | -- | --
+Corporativa | Estratégico, visão holística | TOGAF, LeanIX, Capabilities, ArchiMate | Comunicação executiva, visão sistêmica
+de Soluções | Tradutor entre negócio e TI | Integrações, modelagem de soluções, API | Liderança, negociação, visão prática
+de Software | Técnico e detalhista | DDD, CQRS, Clean Architecture, UML | Colaboração, atenção a detalhes
+
+## Consequências da Ausência de Arquitetura
+
+
+Ausência de... | Problemas Gerados
+-- | --
+Arquitetura Corporativa | Estratégias desalinhadas, redundâncias, baixa governança
+Arquitetura de Soluções | Soluções isoladas, retrabalho, tecnologias incompatíveis
+Arquitetura de Software | Códigos frágeis, baixa performance, dívidas técnicas acumuladas
+
+## Diagrama Conceitual
+_Camadas da Arquitetura Empresarial:_
+
+```
++---------------------------+
+|  Arquitetura Corporativa |
+|  Estratégia e Governança |
++---------------------------+
+         /       \
++---------------------------+
+|  Arquitetura de Soluções |
+|  Integração e Visão Ponta |
++---------------------------+
+         /       \
++---------------------------+
+|  Arquitetura de Software |
+|  Design Técnico e Código |
++---------------------------+
+```
+
+
+# Conclusão
+A arquitetura de TI vai muito além de escolher frameworks ou linguagens. Ela é a espinha dorsal que conecta o presente ao futuro da organização. Quando bem estruturada, ela evita desperdícios, acelera entregas e dá segurança às decisões.
+
+Agora é com você!
+
+Sua empresa valoriza arquitetura em todos esses níveis?
+
+Você está atuando no nível certo, com as ferramentas certas?
+
+Compartilhe este artigo, marque outros arquitetos e contribua para uma TI mais estratégica e sustentável.
